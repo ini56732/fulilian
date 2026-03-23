@@ -28,8 +28,8 @@ export default {
         }
       },
       fontFamily: {
-        serif: ['"Noto Serif SC"', 'serif'],
-        sans: ['"Inter"', 'sans-serif'],
+        serif: ['"Noto Serif SC"', 'STSong', '"Songti SC"', '"Source Han Serif SC"', 'serif'],
+        sans: ['"Inter"', 'system-ui', '-apple-system', 'sans-serif'],
       }
     },
   },
