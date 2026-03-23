@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200">
+  <defs>
+    <radialGradient id="vinylShade" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#1f1f1f"/>
+      <stop offset="55%" stop-color="#101010"/>
+      <stop offset="100%" stop-color="#050505"/>
+    </radialGradient>
+    <radialGradient id="centerGlow" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="photoHole">
+      <rect width="100%" height="100%" fill="white"/>
+      <circle cx="600" cy="600" r="180" fill="black"/>
+    </mask>
+  </defs>
+
+  <!-- Vinyl with transparent center hole -->
+  <circle cx="600" cy="600" r="520" fill="url(#vinylShade)" mask="url(#photoHole)"/>
+
+  <!-- Groove lines -->
+  <g stroke="#2e2e2e" stroke-width="2" fill="none" opacity="0.55" mask="url(#photoHole)">
+    <circle cx="600" cy="600" r="490"/>
+    <circle cx="600" cy="600" r="472"/>
+    <circle cx="600" cy="600" r="454"/>
+    <circle cx="600" cy="600" r="436"/>
+    <circle cx="600" cy="600" r="418"/>
+    <circle cx="600" cy="600" r="400"/>
+    <circle cx="600" cy="600" r="382"/>
+    <circle cx="600" cy="600" r="364"/>
+    <circle cx="600" cy="600" r="346"/>
+    <circle cx="600" cy="600" r="328"/>
+    <circle cx="600" cy="600" r="310"/>
+    <circle cx="600" cy="600" r="292"/>
+    <circle cx="600" cy="600" r="274"/>
+    <circle cx="600" cy="600" r="256"/>
+    <circle cx="600" cy="600" r="238"/>
+    <circle cx="600" cy="600" r="220"/>
+    <circle cx="600" cy="600" r="202"/>
+  </g>
+
+  <!-- soft highlight -->
+  <ellipse cx="470" cy="390" rx="180" ry="95" fill="#ffffff" opacity="0.08" transform="rotate(-18 470 390)" mask="url(#photoHole)"/>
+  <ellipse cx="780" cy="860" rx="120" ry="60" fill="#ffffff" opacity="0.04" transform="rotate(18 780 860)" mask="url(#photoHole)"/>
+
+  <!-- Photo placement guide -->
+  <circle cx="600" cy="600" r="188" fill="url(#centerGlow)"/>
+  <circle cx="600" cy="600" r="180" fill="none" stroke="#e34b4b" stroke-width="16" opacity="0.95"/>
+  <circle cx="600" cy="600" r="155" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="8 10" opacity="0.7"/>
+  <circle cx="600" cy="600" r="14" fill="#2d2d2d" stroke="#555" stroke-width="4"/>
+</svg>
